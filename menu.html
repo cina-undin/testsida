@@ -1,41 +1,119 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <title>Kafe Hornet</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-<body>
-        <header>
-      <nav class="sidomeny">
-        <ul>
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kafe Hornet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="background">
+
+<header class="header">
+  <a href="index.html" class="logo">Kafé Hörnet</a>
+
+  <nav class="header" aria-label="Huvudmeny">
+    <ul>
+      <li><a href="index.html">Start</a></li>
+      <li><a href="menu.html" class="aktiv" aria-current="page">Meny</a></li>
+      <li><a href="booking.html">Boka bord</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<h1>Meny</h1>
+<p>Allt bakas på plats varje morgon. Säg till om du har en allergi så hjälper vi dig.</p>
+
+<section>
+  <p class="all-alternatives">Alla</p>
+  <a href="#kaffe" class="alternatives">Kaffe</a>
+  <a href="#bakat" class="alternatives">Bakat</a>
+  <a href="#lunch" class="alternatives">Lunch</a>
+</section>
+
+<section>
+  <h2 id="kaffe">Kaffe</h2>
+          <ul class="menu-list">
           <li>
-            <a href="index.html"><strong>Hem</strong></a>
+            <p>Bryggkaffe<br>Dagens bryggning från Järna Rosteri. Påtår ingår.<br></p>
+            <p class="menu-price">35kr</p>
+            
           </li>
           <li>
-            <a href="menu.html"><strong>Meny</strong></a>
+            <p>Espresso<br>Dubbel<br></p>
+            <p class="menu-price">32kr</p>
+           
           </li>
           <li>
-            <a href="booking.html"><strong>Catering</strong></a>
+            <p>Cappuccino<br>Espresso, mjölk, mjölkskum.<br></p>
+            <p class="menu-price">45kr</p>
+           
           </li>
           <li>
-            <a href="aboutus.html"><strong>Om oss</strong></a>
+            <p>Latte<br>Dubbel espresso och skummad mjölk<br></p>
+            <p class="menu-price">49kr</p>
+            
+          </li>
+          <li>
+            <p>Chai Latte   <span class="box">veganskt</span><br>Kryddigt te med havremjölk<br></p>
+            <p class="menu-price">49kr</p>
+            
           </li>
         </ul>
-      </nav>
-    </header>
+</section>
+<h2 id="bakat">Bakat</h2>
+<ul class="menu-list">
+<li>
+  <p>Kanelbulle <br>Kardemumma i degen, pärlsocker på toppen.<br></p>
+  <p class="menu-price">38kr</p>
+</li>
+<li>
+  <p>Kardemummabulle <br>Vår mest sålda.<br></p>
+  <p class="menu-price">38kr</p>
+  
+</li>
+<li>
+<p>Morotskaka   <span class="box">veganskt</span><br>Med frosting på cashew<br></p>
+<p class="menu-price">45kr</p>
 
-    
-<p>
-<label for="service">Vad ska vi göra?</label>
-<select id="service" required>
-  <option value="">Välj en tjänst</option>
-  <option value="catering">Catering</option>
-  <option value="event">Event</option>
-  <option value="other">Annat</option>
-</select>
-</p>
-    
+</li>
+<li>
+  <p>Chokladboll<br>Klassikern, rullad i kokos.<br></p>
+  <p class="menu-price">25kr</p>
+  
+</li>
+<li>
+<p>Surdegsmacka<br>Rostad, med västerbottenost och picklad rödlök.<br></p>
+<p class="menu-price">75kr</p>
+
+</li>
+</ul>
+<h2 id="lunch">Lunch</h2>
+<p>Serveras 11.00-14.00</p>
+<ul class="menu-list">
+<li>
+  <p>Dagens soppa   <span class="box">veganskt</span><br>Byts varje dag, alltid med bröd.<br></p>
+  <p class="menu-price">115kr</p>
+  
+</li>
+<li>
+  <p>Sallad med halloumi<br>Rostade rotfrukter, linser, citronvinägrett.<br></p>
+  <p class="menu-price">129kr</p>
+  
+</li>
+<li>
+  <p>Toast Hörnet<br>Skinka, ost, senapskräm. Serveras med liten sallad<br></p>
+  <p class="menu-price">109kr</p>
+ 
+</li>
+<li>
+  <p>Dagens paj<br>Fråga i disken.<br></p>
+  <p class="menu-price">119kr</p>
+ 
+</li>
+</ul>
+</main>
+
     <footer>
       <div class="footer-grid">
         <section>
@@ -44,17 +122,14 @@
         </section>
         <section>
           <h4>Öppettider</h4>
-          <p>Måndag-fredag 07:30-18:00. <br>Lördag-Söndag 09:00-17:00.</p>
+          <p>Måndag-fredag 07:30-18:00. <br>Lördag-Söndag 09:00-17:00.<br></p>
         </section>
         <section>
           <h4>Kontakt</h4>
           <p>hej@kafehornet.example <br>08 123 456 78<br></p>
         </section>
-      </div>
-      <div class="social-links">
-        <a href="https://www.facebook.com" target="_blank">Facebook</a>
-        <a href="https://www.instagram.com" target="_blank">Instagram</a>
-      </div>
+        </div>
     </footer>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>

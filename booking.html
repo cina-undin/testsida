@@ -8,54 +8,77 @@
   </head>
 <body>
     <header>
-      <nav class="sidomeny">
+      <p>Kafé Hörnet</p>
+      <nav class="header">
         <ul>
           <li>
-            <a href="index.html"><strong>Hem</strong></a>
+            <a href="index.html">Start</a>
           </li>
           <li>
-            <a href="menu.html"><strong>Meny</strong></a>
+            <a href="menu.html">Meny</a>
           </li>
           <li>
-            <a href="booking.html"><strong>Catering</strong></a>
+            <a href="booking.html" class="aktiv" aria-current="page">Boka bord</a>
           </li>
-          <li>
-            <a href="aboutus.html"><strong>Om oss</strong></a>
-          </li>
+        
         </ul>
       </nav>
     </header>
-<form>
+<main>
+  <h1>Boka bord</h1>
+  <p>Fyll i formuläret så bekräftar vi via e-post inom en timme under öppettid.<br>
+    Sällskap över 8 personer: ring oss.</p>
 
-<h1>Vill du boka bord?</h1>
-<p>
-<label for="name">Namn</label>
-<input type="text" id="name" required/>
-</p>
+  <form class="booking-form" id="booking-form" novalidate>
+    <div>
+      <label for="name">Namn</label>
+      <input type="text" id="name" required />
+      <p class="error-message" id="name-error" hidden>Fyll i ditt namn.</p>
+    </div>
 
-<p>
-<label for="date">Önskad dag</label>
-<input type="date" id="date" required/>
-</p>
+    <div>
+      <label for="email">E-post</label>
+      <input type="email" id="email" required />
+      <p class="error-message" id="email-error" hidden>Skriv en korrekt e-postadress.</p>
+    </div>
 
+    <div>
+      <label for="date">Datum</label>
+      <input type="date" id="date" required />
+      <p class="error-message" id="date-error" hidden>Välj ett datum.</p>
+    </div>
 
-<p>
-<label for="count">Hur många?</label>
-<input type="number" id="count" required/>
-</p>
+    <div>
+      <label for="time">Tid</label>
+      <select id="time">
+        <option>09:00</option>
+        <option>10:00</option>
+        <option>11:00</option>
+        <option>12:00</option>
+        <option>13:00</option>
+        <option>14:00</option>
+        <option>15:00</option>
+        <option>16:00</option>
+        <option class="time-error" id=""
+      </select>
+    </div>
 
+    <div>
+      <label for="count">Antal personer</label>
+      <input type="number" id="count" min="1" max="7" required />
+      <p class="error-message" id="count-error" hidden>Ange mellan 1 och 7 personer.</p>
+    </div>
 
-<p>
-<label for="message">Har du några allergier?</label>
-<textarea id="message"></textarea>
-</p>
+    <div>
+      <label for="message">Meddelande (frivilligt)</label>
+      <textarea id="message"></textarea>
+    </div>
 
+    <button type="submit" class="button">Skicka bokning</button>
+  </form>
 
-<p>
-<button>Skicka förfrågan</button>
-</p>
-
-</form>
+  <p id="confirmation" aria-live="polite"></p>
+</main>
 
     <footer>
       <div class="footer-grid">
@@ -65,17 +88,15 @@
         </section>
         <section>
           <h4>Öppettider</h4>
-          <p>Måndag-fredag 07:30-18:00. <br>Lördag-Söndag 09:00-17:00.</p>
+          <p>Måndag-fredag 07:30-18:00. <br>Lördag-Söndag 09:00-17:00.<br></p>
         </section>
         <section>
           <h4>Kontakt</h4>
           <p>hej@kafehornet.example <br>08 123 456 78<br></p>
         </section>
-      </div>
-      <div class="social-links">
-        <a href="https://www.facebook.com" target="_blank">Facebook</a>
-        <a href="https://www.instagram.com" target="_blank">Instagram</a>
-      </div>
+        </div>
     </footer>
-</body>
+    <script src="script.js"></script>
+  </body>
+
 </html>
