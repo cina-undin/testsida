@@ -3,13 +3,16 @@
 <html lang="sv">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Kafe Hornet</title>
     <link rel="stylesheet" href="style.css" />
   </head>
 <body>
-    <header>
-      <p>Kafé Hörnet</p>
+
+        <header>
+          <p>Kafé Hörnet</p>
       <nav class="header">
+        <button class="menu-button" aria-expanded="false">Meny</button>
         <ul>
           <li>
             <a href="index.html">Start</a>
@@ -20,7 +23,6 @@
           <li>
             <a href="booking.html" class="aktiv" aria-current="page">Boka bord</a>
           </li>
-        
         </ul>
       </nav>
     </header>
@@ -28,6 +30,9 @@
   <h1>Boka bord</h1>
   <p>Fyll i formuläret så bekräftar vi via e-post inom en timme under öppettid.<br>
     Sällskap över 8 personer: ring oss.</p>
+    
+
+
 
   <form class="booking-form" id="booking-form" novalidate>
     <div>
@@ -50,17 +55,18 @@
 
     <div>
       <label for="time">Tid</label>
-      <select id="time">
-        <option>09:00</option>
-        <option>10:00</option>
-        <option>11:00</option>
-        <option>12:00</option>
-        <option>13:00</option>
-        <option>14:00</option>
-        <option>15:00</option>
-        <option>16:00</option>
-        <option class="time-error" id=""
+      <select id="time" required>
+        <option value="">Välj tid</option>
+        <option value="09:00">09:00</option>
+        <option value="10:00">10:00</option>
+        <option value="11:00">11:00</option>
+        <option value="12:00">12:00</option>
+        <option value="13:00">13:00</option>
+        <option value="14:00">14:00</option>
+        <option value="15:00">15:00</option>
+        <option value="16:00">16:00</option>
       </select>
+      <p class="error-message" id="time-error" hidden>Välj en tid.</p>
     </div>
 
     <div>
@@ -83,15 +89,15 @@
     <footer>
       <div class="footer-grid">
         <section>
-          <h4>Hitta hit</h4>
+          <h2>Hitta hit</h2>
           <p>Hörngatan 12, 118 65 Stockholm. <br>Två minuter från Mariatorgets tunnelbana<br> <br>© Kafé Hörnet 2026.<br></p>
         </section>
         <section>
-          <h4>Öppettider</h4>
+          <h2>Öppettider</h2>
           <p>Måndag-fredag 07:30-18:00. <br>Lördag-Söndag 09:00-17:00.<br></p>
         </section>
         <section>
-          <h4>Kontakt</h4>
+          <h2>Kontakt</h2>
           <p>hej@kafehornet.example <br>08 123 456 78<br></p>
         </section>
         </div>

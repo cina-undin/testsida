@@ -2,34 +2,41 @@
 <html lang="sv">
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Kafe Hornet</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body class="background">
 
-<header class="header">
-  <a href="index.html" class="logo">Kafé Hörnet</a>
-
-  <nav class="header" aria-label="Huvudmeny">
-    <ul>
-      <li><a href="index.html">Start</a></li>
-      <li><a href="menu.html" class="aktiv" aria-current="page">Meny</a></li>
-      <li><a href="booking.html">Boka bord</a></li>
-    </ul>
-  </nav>
-</header>
+        <header>
+          <p>Kafé Hörnet</p>
+      <nav class="header">
+        <button class="menu-button" aria-expanded="false">Meny</button>
+        <ul>
+          <li>
+            <a href="index.html">Start</a>
+          </li>
+          <li>
+            <a href="menu.html" class="aktiv" aria-current="page">Meny</a>
+          </li>
+          <li>
+            <a href="booking.html">Boka bord</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
 
 <main>
 <h1>Meny</h1>
 <p>Allt bakas på plats varje morgon. Säg till om du har en allergi så hjälper vi dig.</p>
 
-<section>
+<div>
   <p class="all-alternatives">Alla</p>
   <a href="#kaffe" class="alternatives">Kaffe</a>
   <a href="#bakat" class="alternatives">Bakat</a>
   <a href="#lunch" class="alternatives">Lunch</a>
-</section>
+</div>
 
 <section>
   <h2 id="kaffe">Kaffe</h2>
@@ -117,15 +124,15 @@
     <footer>
       <div class="footer-grid">
         <section>
-          <h4>Hitta hit</h4>
+          <h2>Hitta hit</h2>
           <p>Hörngatan 12, 118 65 Stockholm. <br>Två minuter från Mariatorgets tunnelbana<br> <br>© Kafé Hörnet 2026.<br></p>
         </section>
         <section>
-          <h4>Öppettider</h4>
+          <h2>Öppettider</h2>
           <p>Måndag-fredag 07:30-18:00. <br>Lördag-Söndag 09:00-17:00.<br></p>
         </section>
         <section>
-          <h4>Kontakt</h4>
+          <h2>Kontakt</h2>
           <p>hej@kafehornet.example <br>08 123 456 78<br></p>
         </section>
         </div>

@@ -38,7 +38,7 @@ header {
   display: flex;
   align-items: center;
   text-decoration: none;
-  border-bottom: 2px solid #e6dccf; /* osynlig, så texten inte hoppar */
+  border-bottom: 2px solid #e6dccf; 
 }
 
 .aktiv {
@@ -71,6 +71,7 @@ h1 {
 img {
   max-width: 100%;
   border-radius: 8px;
+  height: auto;
 }
 
 a {
@@ -90,7 +91,10 @@ header {
   justify-content: space-between;
   align-items: center;
   padding-block: 16px;
+  display: flex;
+  
 }
+
 header a{
   color: black;
 }
@@ -239,6 +243,13 @@ nav a {
   margin-block: 48px;
   border-radius: 8px;
 }
+.info-card{
+  display: grid;
+  grid-template-columns: 500px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+     
 
 .booking-form input,
 .booking-form select,
@@ -290,11 +301,16 @@ footer {
     display: block;
   }
   nav ul {
-    display: none;            
+    display: none;
     flex-direction: column;
     gap: 8px;
   }
-  .hero,
+  nav ul.open {
+    display: flex;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+  }
   .card-row {
     flex-direction: column;
   }
@@ -304,7 +320,3 @@ footer {
 }
 
 
-/*AI med hjälp för hero bilden och att den hamnade konsgigt
-footer för att den ska fylla hela skärmen (main var stängd i footern och hamnade därför i den regeln istället för footerns)
-men även hur jag skulle få priset på höger sida bredvid produkterna, jag skrev först att den skulle hålla sig till höger
-problemet blev de att efterom den stod under <p> så hamnade den inte bredvid, jag förstod sedan att jag behövcde klassa listorna i html och css 

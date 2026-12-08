@@ -1,12 +1,13 @@
 
-//Hitta knappen
 const menuButton = document.querySelector(".menu-button");
-
+const menuList = document.querySelector("nav ul");
 
 //Lyssna på klicket
-if (menuButton) {
-    menuButton.addEventListener("click", function (){ //funktion tar inte emot något
-        console.log("knappen klickad");
+if (menuButton && menuList) {
+    menuButton.addEventListener("click", function () {
+        menuList.classList.toggle("open");
+        const isOpen = menuList.classList.contains("open");
+        menuButton.setAttribute("aria-expanded", isOpen);
     });
 }
 
@@ -14,6 +15,10 @@ const name = document.querySelector("#name");
 const nameError = document.querySelector("#name-error");
 const email = document.querySelector("#email");
 const emailError = document.querySelector("#email-error");
+const dateInput = document.querySelector("#date");
+const dateError = document.querySelector("#date-error");
+const timeInput = document.querySelector("#time");
+const timeError = document.querySelector("#time-error");
 const countInput = document.querySelector("#count");
 const countError = document.querySelector("#count-error");
 const confirmation = document.querySelector("#confirmation");
@@ -42,6 +47,24 @@ if (form) {
         } else {
             emailError.hidden = false;
             email.setAttribute("aria-invalid", "true");
+            allok = false;
+        }
+
+        if (dateInput.value !== "") {
+            dateError.hidden = true;
+            dateInput.removeAttribute("aria-invalid");
+        } else {
+            dateError.hidden = false;
+            dateInput.setAttribute("aria-invalid", "true");
+            allok = false;
+        }
+
+        if (timeInput.value !== "") {
+            timeError.hidden = true;
+            timeInput.removeAttribute("aria-invalid");
+        } else {
+            timeError.hidden = false;
+            timeInput.setAttribute("aria-invalid", "true");
             allok = false;
         }
 
