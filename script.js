@@ -2,7 +2,7 @@
 const menuButton = document.querySelector(".menu-button");
 const menuList = document.querySelector("nav ul");
 
-//Lyssna på klicket
+
 if (menuButton && menuList) {
     menuButton.addEventListener("click", function () {
         menuList.classList.toggle("open");
@@ -23,11 +23,11 @@ const countInput = document.querySelector("#count");
 const countError = document.querySelector("#count-error");
 const confirmation = document.querySelector("#confirmation");
 
-//Formulär
+
 const form = document.querySelector("#booking-form");
 if (form) {
     form.addEventListener("submit", function (event) {
-        //Formuläret postas
+     
         
         event.preventDefault();
         let allok = true;
