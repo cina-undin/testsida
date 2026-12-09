@@ -127,12 +127,7 @@ nav a {
   margin: 0 0 16px;
 }
 
-.hero img {
-  width: 100%;       
-  max-width: none;   
-  height: auto;
-  justify-self: stretch;
-}
+
 
 
 .button {
@@ -276,6 +271,10 @@ footer {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
+}
+
+.confirmation{
+  border: 1px solid white;
 }
 
 /*mobil*/
